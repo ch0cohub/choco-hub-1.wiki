@@ -97,9 +97,11 @@
     * La descripción de cada **issue** debe incluir:
       - Contexto del problema o mejora.
       - Pasos para reproducir el problema, si aplica.
-    * Se deben diferenciar los **issues** en tres tipos:  
+    * Se deben diferenciar los **issues** en los tipos:  
       - **Bugs**: problemas técnicos o fallos.  
       - **Features**: nuevas funcionalidades o mejoras.  
+      - **Tests**: nuevas pruebas o cambios a pruebas.  
+      - **Documentation**: documentación del código o de la gestión de la configuración.  
       - **Tasks**: tareas específicas relacionadas con el proyecto.
     * Se asignarán etiquetas a los **issues** de acuerdo a su naturaleza (e.g., "bug", "enhancement", "priority: high/medium/low").
   
@@ -111,6 +113,7 @@
   * **Acuerdo 2024-04-03**: Estados del **Issue**:
     - **Open**: El **issue** ha sido creado y está pendiente de revisión.
     - **In Progress**: El equipo está trabajando en la solución del **issue**.
+    - **In Review**: El equipo está trabajando en la revisión del **issue**.
     - **Closed**: El **issue** está completamente resuelto y cerrado.
   
   * **Acuerdo 2024-04-04**: Los **issues** serán revisados al menos una vez por semana para ajustar prioridades y confirmar el progreso.
