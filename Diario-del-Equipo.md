@@ -130,15 +130,13 @@
 
   
   * **Acuerdo 2024-05-01**: Se acuerda implementar la siguiente estrategia de ramas para asegurar la organización y estabilidad del código:
-    - **Rama master**: Contendrá el código en su versión de producción. Solo se fusionan cambios completamente probados y revisados. Debe estar en un estado estable en todo momento. Las versiones liberadas se etiquetarán aquí con un número de versión semántica.
-    - **Rama develop**: Es la rama principal de desarrollo. Integra los cambios de todas las ramas de Work Items (WI). Actúa como la rama previa a master y debe estar en un estado funcional, aunque puede tener características en desarrollo. Se fusiona con master solo cuando se completa una versión estable para producción.
+    - **Rama main**: Contendrá el código en su versión de producción. Solo se fusionan cambios completamente probados y revisados. Debe estar en un estado estable en todo momento. Las versiones liberadas se etiquetarán aquí con un número de versión semántica. Es la rama principal de desarrollo. Integra los cambios de todas las ramas de Work Items (WI).
 
-  * **Acuerdo 2024-05-02**: Para cada **Work Item (WI)**, se creará una rama específica, nombrada a partir del WI con el que se esté trabajando. Estas ramas permiten que cada WI se desarrolle de forma aislada y facilite su revisión y pruebas. Las ramas de WI se crean a partir de develop y se fusionan de vuelta a develop una vez que el trabajo ha sido revisado y aprobado.
+  * **Acuerdo 2024-05-02**: Para cada **Work Item (WI)**, se creará una rama específica, nombrada a partir del WI con el que se esté trabajando. Estas ramas permiten que cada WI se desarrolle de forma aislada y facilite su revisión y pruebas. Las ramas de WI se crean a partir de mainy se fusionan de vuelta a mainuna vez que el trabajo ha sido revisado y aprobado.
 
   * **Acuerdo 2024-05-03**: El flujo de trabajo de las ramas será el siguiente:
-    - **Crear una rama por WI**: Al iniciar un nuevo WI, se crea una rama basada en develop para ese WI.
-    - **Revisión y fusión a develop**: Cada pull request (PR) hacia develop debe ser revisado y aprobado antes de la fusión. Al aprobar el PR, la rama del WI se fusiona en develop y se elimina.
-    - **Fusión de develop a master**: Una vez que todas las ramas de WI previstas para una versión están fusionadas y probadas en develop, se realiza una fusión final en master para liberar una nueva versión de producción.
+    - **Crear una rama por WI**: Al iniciar un nuevo WI, se crea una rama basada en main para ese WI.
+    - **Revisión y fusión a main**: Cada pull request (PR) hacia main debe ser revisado y aprobado antes de la fusión. Al aprobar el PR, la rama del WI se fusiona en main y se elimina.
 
   * **Acuerdo 2024-05-04**: La estrategia de versionado será basada en el esquema de **Versionado Semántico (MAJOR.MINOR.PATCH)**:
     - **MAJOR**: Cambios incompatibles con versiones anteriores.
@@ -146,10 +144,9 @@
     - **PATCH**: Correcciones menores y ajustes compatibles con versiones anteriores.
 
   * **Acuerdo 2024-05-05**: El flujo de versionado será el siguiente:
-    - **Versión en Desarrollo**: Los cambios en develop reflejan la próxima versión que será liberada. Los desarrolladores pueden usar etiquetas pre-release (-alpha, -beta) en develop para identificar versiones en pruebas.
-    - **Liberación en Producción**: Al fusionar develop en master para una nueva versión, se asigna una etiqueta de versión (vX.Y.Z). El incremento en la versión dependerá de los cambios realizados:
+    - **Liberación en Producción**: Al fusionar en main para una nueva versión, se asigna una etiqueta de versión (vX.Y.Z). El incremento en la versión dependerá de los cambios realizados:
       - Incremento de MAJOR para cambios grandes e incompatibles.
       - Incremento de MINOR para nuevas funcionalidades compatibles.
       - Incremento de PATCH para correcciones de errores menores.
   
-  * **Acuerdo 2024-05-06**: Al momento de la fusión en master, se creará una etiqueta con la versión en formato vX.Y.Z. Estas etiquetas servirán para rastrear la historia de las versiones en el repositorio y facilitar la identificación de cambios.
+  * **Acuerdo 2024-05-06**: Al momento de la fusión en main, se creará una etiqueta con la versión en formato vX.Y.Z. Estas etiquetas servirán para rastrear la historia de las versiones en el repositorio y facilitar la identificación de cambios.
