@@ -50,7 +50,6 @@
       - **Asignado**: El WI es creado y asignado a uno de los miembros.
       - **En Progreso**: El WI está siendo trabajado activamente.
       - **En Revisión**: Se revisa el WI para asegurar la calidad y cumplimiento de los requisitos.
-      - **Bloqueado**: El WI tiene impedimentos que necesitan ser resueltos antes de continuar.
       - **Completado**: El WI ha sido revisado y aprobado, y se considera finalizado.
     - **Ejemplo de Ciclo de Vida de un WI**: Nuevo ➔ En Progreso ➔ En Revisión ➔ Completado.
   * **Acuerdo 2024-02-06**: Para organizar el trabajo y la naturaleza de cada WI, se definen los siguientes tipos:
