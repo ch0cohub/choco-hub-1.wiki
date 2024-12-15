@@ -35,7 +35,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | HH | XX | YY | ZZ | II | Descripción breve 
 [DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | HH | XX | YY | ZZ | II | Descripción breve 
 [GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | HH | XX | YY | ZZ | II | Descripción breve 
-[PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | HH | XX | YY | ZZ | II | Descripción breve 
+[PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | HH | 13 | 842 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
