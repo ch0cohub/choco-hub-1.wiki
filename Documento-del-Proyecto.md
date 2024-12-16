@@ -30,7 +30,7 @@ https://github.com/ch0cohub/choco-hub-1/graphs/contributors
 
 Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[ALONSO LANZARÁN, ALFONSO LUIS](https://github.com/alfalolan) | XX | YY | ZZ | II | Descripción breve 
+[ALONSO LANZARÁN, ALFONSO LUIS](https://github.com/alfalolan) | 7 | 170 | 3| 3 | Permite que puedas editar un UVL para luego copiarlo o guardarlo y exportarlo
 [CABALLERO MARÍA, PABLO](https://github.com/Pablo-Caballero-Maria) | 70 | 771 | 14 | 8 | Generar nuevos criterios de búsqueda para el módulo "explore" e implementar un sistema de descarga para los resultados filtrados 
 [CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | XX | YY | ZZ | II | Descripción breve 
 [DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | 43 | 1378 | 9 | 17 | Ver datasets de un autor - Ver uvl en distintos formatos 
