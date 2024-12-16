@@ -12,7 +12,7 @@
 * [PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 10
+* Total de reuniones: 11
 * Total de reuniones presenciales: 6
 * Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 4 horas
