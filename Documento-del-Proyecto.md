@@ -30,13 +30,13 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[ALONSO LANZARÁN, ALFONSO LUIS](https://github.com/alfalolan) | HH | XX | YY | ZZ | II | Descripción breve 
-[CABALLERO MARÍA, PABLO](https://github.com/Pablo-Caballero-Maria) | HH | XX | YY | ZZ | II | Descripción breve 
-[CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | HH | XX | YY | ZZ | II | Descripción breve 
-[DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | HH | XX | YY | ZZ | II | Descripción breve 
-[GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | HH | XX | YY | ZZ | II | Descripción breve 
-[PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | HH | 13 | 842 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+[ALONSO LANZARÁN, ALFONSO LUIS](https://github.com/alfalolan) | 30 | XX | YY | ZZ | II | Descripción breve 
+[CABALLERO MARÍA, PABLO](https://github.com/Pablo-Caballero-Maria) | 30 | XX | YY | ZZ | II | Descripción breve 
+[CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | 30 | XX | YY | ZZ | II | Descripción breve 
+[DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | 30 | XX | YY | ZZ | II | Descripción breve 
+[GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | 30 | XX | YY | ZZ | II | Descripción breve 
+[PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | 30 | 13 | 842 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
+**TOTAL** | t180  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
