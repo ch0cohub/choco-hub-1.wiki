@@ -22,11 +22,11 @@
 
 # Apartados del documento 
 
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
 
 ### Indicadores del proyecto
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
+https://github.com/ch0cohub/choco-hub-1/graphs/contributors
 
 Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -38,12 +38,6 @@ Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 [PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | 13 | 842 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
 **TOTAL** | tXX | tYY | tZZ | tII | Descripción breve 
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
