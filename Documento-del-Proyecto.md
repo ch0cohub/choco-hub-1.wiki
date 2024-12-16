@@ -31,7 +31,7 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [ALONSO LANZARÁN, ALFONSO LUIS](https://github.com/alfalolan) | XX | YY | ZZ | II | Descripción breve 
-[CABALLERO MARÍA, PABLO](https://github.com/Pablo-Caballero-Maria) | XX | YY | ZZ | II | Descripción breve 
+[CABALLERO MARÍA, PABLO](https://github.com/Pablo-Caballero-Maria) | 70 | 771 | 14 | 8 | Generar nuevos criterios de búsqueda para el módulo "explore" e implementar un sistema de descarga para los resultados filtrados 
 [CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | XX | YY | ZZ | II | Descripción breve 
 [DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | XX | YY | ZZ | II | Descripción breve 
 [GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | XX | YY | ZZ | II | Descripción breve 
