@@ -33,7 +33,7 @@ Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 [ALONSO LANZARÁN, ALFONSO LUIS](https://github.com/alfalolan) | XX | YY | ZZ | II | Descripción breve 
 [CABALLERO MARÍA, PABLO](https://github.com/Pablo-Caballero-Maria) | 70 | 771 | 14 | 8 | Generar nuevos criterios de búsqueda para el módulo "explore" e implementar un sistema de descarga para los resultados filtrados 
 [CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | XX | YY | ZZ | II | Descripción breve 
-[DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | XX | YY | ZZ | II | Descripción breve 
+[DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | 43 | 1378 | 9 | 16 | Ver datasets de un autor, ver uvl en distintos formatos 
 [GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | XX | YY | ZZ | II | Descripción breve 
 [PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | 13 | 842 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
 **TOTAL** | tXX | tYY | tZZ | tII | Descripción breve 
