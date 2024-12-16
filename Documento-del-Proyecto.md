@@ -41,7 +41,7 @@ Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Choco-Hub-2](https://github.com/ch0cohub/choco-hub-2): breve descripción de la integración 
+* [Choco-Hub-2](https://github.com/ch0cohub/choco-hub-2): Nos hemos integrado con choco2 para poder optar a la nota máxima, la integración se realiza en nuestro repo mediante la generación automática de pull request con los cambios que ellos incluyen en main
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
