@@ -120,7 +120,7 @@ A lo largo del desarrollo del proyecto, se han implementado varios cambios y mej
 
 - **Automatización de las pruebas**: Se configuró un flujo de trabajo en GitHub Actions (check_tests.yml) para automatizar la ejecución de pruebas en el sistema. Esta automatización permite verificar la estabilidad y fiabilidad del código de forma continua, detectando fallos en etapas tempranas del desarrollo al integrar cambios en el repositorio. 
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 
 El proyecto **choco-hub-1** se centra en la gestión y análisis de modelos de características utilizando el formato **UVL** (Universal Variability Language). Para asegurar la calidad, eficiencia y colaboración dentro del equipo, se ha seguido un proceso estructurado que integra diversas herramientas y metodologías.
 
