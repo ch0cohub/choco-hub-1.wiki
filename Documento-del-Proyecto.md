@@ -24,15 +24,15 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
-### Descripción del sistema 
+## Descripción del sistema 
 
 El repositorio [ch0cohub/choco-hub-1](https://github.com/ch0cohub/choco-hub-1) alberga un sistema desarrollado por DiversoLab que se centra en la gestión y análisis de modelos de características utilizando el formato UVL (Universal Variability Language). Este proyecto sigue los principios de ciencia abierta, integrándose con plataformas como Zenodo y herramientas como Flamapy para facilitar la colaboración y la reproducibilidad en la investigación.
 
-## Descripción Funcional del Sistema
+### Descripción Funcional del Sistema
 
 El sistema tiene como objetivo principal proporcionar una plataforma para almacenar, gestionar y analizar modelos de características en formato UVL. Estos modelos son esenciales en la ingeniería de software para representar y gestionar la variabilidad en líneas de productos de software. La integración con Zenodo permite el almacenamiento y la asignación de DOI a los modelos, facilitando su citación y acceso en la comunidad científica. Además, el uso de Flamapy proporciona herramientas para el análisis de estos modelos, permitiendo operaciones como la validación, configuración y optimización.
 
-## Descripción Técnica y Arquitectónica
+### Descripción Técnica y Arquitectónica
 
 El sistema está desarrollado principalmente en Python y se estructura en varios componentes clave:
 
@@ -46,7 +46,7 @@ El sistema está desarrollado principalmente en Python y se estructura en varios
 
 La arquitectura del sistema sigue una estructura modular que facilita la escalabilidad y el mantenimiento. La integración continua y despliegue continuo (CI/CD) se gestionan mediante GitHub Actions, con flujos de trabajo definidos en el directorio `.github/workflows`. Por ejemplo, el archivo `deploy_to_render.yml` automatiza el despliegue de la aplicación en la plataforma Render, asegurando que las actualizaciones se implementen de manera eficiente. 
 
-## Relación entre Componentes y Subsistemas
+### Relación entre Componentes y Subsistemas
 
 Los diferentes componentes del sistema interactúan de manera cohesiva para proporcionar las funcionalidades previstas:
 
@@ -56,7 +56,7 @@ Los diferentes componentes del sistema interactúan de manera cohesiva para prop
 
 - **Integración con Flamapy y Zenodo**: La aplicación se comunica con Flamapy para realizar análisis avanzados de los modelos de características y con Zenodo para el almacenamiento y gestión de los modelos, permitiendo una integración fluida con estas plataformas externas.
 
-## Cambios Desarrollados para el Proyecto
+### Cambios Desarrollados para el Proyecto
 
 A lo largo del desarrollo del proyecto, se han implementado varios cambios y mejoras significativas:
 
