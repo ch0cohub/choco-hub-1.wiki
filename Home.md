@@ -15,7 +15,4 @@
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/ch0cohub/choco-hub-1) 
-* [Sistema desplegado](https://choco-hub-1.onrender.com) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [Sistema desplegado](https://choco-hub-1.onrender.com)  
