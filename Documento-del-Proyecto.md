@@ -11,7 +11,7 @@ Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 [CABALLERO MARÍA, PABLO](https://github.com/Pablo-Caballero-Maria) | 70 | 771 | 14 | 8 | Generar nuevos criterios de búsqueda para el módulo "explore" e implementar un sistema de descarga para los resultados filtrados 
 [CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | 9 | 1072 | 7 | 3 | Subir datasets de manera anónima y poder hacerlos públicos más tarde
 [DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | 43 | 1378 | 9 | 17 | Ver datasets de un autor - Ver uvl en distintos formatos 
-[GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | 30 | 1299 | 8 | 11 | Rate Data Set and Models 
+[GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | 36 | 1379 | 8 | 12 | Rate Data Set and Models 
 [PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | 16 | 903 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
 **TOTAL** | 178 | 5885 | 79 | 55| -
 
