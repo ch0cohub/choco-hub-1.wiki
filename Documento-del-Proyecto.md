@@ -127,7 +127,26 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Se propone realizar un cambio menor, cambiar la línea 9 del archivo choco-hub-1/app/modules/public/templates/public
+/index.html para que aparezca todo el texto en negrita. De esta forma centrarnos en el proceso de evolución y gestión de la configuración.
+
+En primer lugar se debe crear una issue en el repositorio asignándole la etiqueta task y alta prioridad, esta issue debe seguir lo definido en la política de gestión de issues un ejemplo de esto sería:
+
+Título: Task: modificar texto
+Descripción: introducir la palabra datasets en la etiqueta <b></b> para que aparezca en negrita
+Etiquetas: Task, High Priority.
+
+Tras crear la issue se le asignará un responsable, por ejemplo antporara.
+Dicho responsable creará una rama a partir de main para realizar los commits necesarios hasta solventar el issue. Esta rama debe seguir las directrices descritas en la política de ramas, un nombre válido sería WI-9-Task_M3 (No sería necesario crear una rama para un cambio tan pequeño pero se hace para ilustrar el proceso completo)
+Una vez creada la rama se realizarán los cambios en el código y se enviarán en un commit que siga lo definido en la política de commit, un commit válido sería.
+Título: Task(public): Cambiar texto latest datests a negrita.
+Una vez realizado el commit que introduce el cambio sería el momento de hacer los tests pertinentes, debido a la trivialidad del cambio no sería necesario.
+Con los test ya implementados se crearía una solicitud de cambio a main, el responsable del cambio(antporara en el ejemplo) asignará como revisor a un miembro del equipo diferente(por ejemplo Franco Dell Águila).
+El encargado de revisar la solicitud de cambio solucionará los conflictos en caso de que los hubiera y aprobará o no la solicitud de cambio.
+Una vez aprobada la solicitud de cambio se cerrará la issue, preferiblemente añadiendo closes #nº de issue en el commit de fusión.
+Al hacer un commit a main aceptando la solicitud de cambio se desencadena la ejecución de diferentes workflows de CI y CD, entre ellos uno que envía a ch0cohub2 una petición de cambio con la ultima actualización de main.
+Por último se borrará la rama utilizada para introducir el cambio.
+
 
 ### Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
