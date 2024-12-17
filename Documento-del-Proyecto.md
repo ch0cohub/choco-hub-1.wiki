@@ -17,12 +17,60 @@ Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 **TOTAL** | tXX | tYY | tZZ | tII | Descripción breve 
 
 
-### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Choco-Hub-2](https://github.com/ch0cohub/choco-hub-2): Nos hemos integrado con choco2 para poder optar a la nota máxima, la integración se realiza en nuestro repo mediante la generación automática de pull request con los cambios que ellos incluyen en main
+### Integración con otros equipos 
+* [Choco-Hub-2](https://github.com/ch0cohub/choco-hub-2): Nos hemos integrado con choco2 para poder optar a la nota máxima, la integración se realiza en nuestro repositorio mediante la generación automática de pull request con los cambios que ellos incluyen en main
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+## Resumen ejecutivo
+
+El repositorio **choco-hub-1** se centra en la gestión y análisis de modelos de características utilizando el formato UVL (Universal Variability Language). Este proyecto integra herramientas como **Zenodo** (en nuestro caso **Fakenodo**) y **Flamapy**, promoviendo los principios de la ciencia abierta.
+
+### Estructura del Repositorio:
+
+- **.github/workflows**: Contiene flujos de trabajo de GitHub Actions para automatizar tareas como despliegues y análisis de código. Por ejemplo, el archivo `render.yml` define un flujo para desplegar la aplicación en la plataforma Render, incluyendo pasos para ejecutar pruebas con Pytest y verificar la salud del servicio tras el despliegue.
+
+- **Documentación**: Proporciona guías y manuales para facilitar la comprensión y uso del proyecto.
+
+- **App**: Incluye el código fuente principal de la aplicación, implementado mayoritariamente en Python, con componentes en HTML y JavaScript.
+
+- **Core**: Contiene módulos esenciales que gestionan la lógica principal del sistema.
+
+- **Docker y Vagrant**: Proporcionan configuraciones para la creación de entornos de desarrollo y despliegue consistentes, facilitando la replicabilidad y portabilidad del proyecto.
+
+- **Migrations**: Almacena scripts para la gestión y actualización de la base de datos, asegurando la integridad de los datos a lo largo del desarrollo.
+
+- **Scripts**: Incluye herramientas auxiliares para tareas automatizadas, como la configuración de hooks de Git mediante `setup-hooks.sh`, que establece verificaciones de sintaxis y pruebas automatizadas antes de cada commit.
+
+### Integraciones y Herramientas:
+
+- **Zenodo** (en nuestro caso **Fakenodo**): Facilita la preservación y compartición de datos científicos, permitiendo la asignación de DOI a los modelos de características almacenados, lo que mejora su citabilidad y acceso.
+
+- **Flamapy**: Una plataforma modular para el análisis de modelos de características, que permite realizar operaciones como la validación, configuración y optimización de dichos modelos.
+
+- **GitHub Actions**: Automatiza procesos de integración continua y despliegue continuo (CI/CD), garantizando que las pruebas se ejecuten automáticamente y que el código se despliegue de manera eficiente.
+
+- **SonarCloud**: Realiza análisis estáticos del código para identificar posibles vulnerabilidades y asegurar la calidad del mismo.
+
+### Pruebas y Calidad del Código:
+
+El proyecto implementa pruebas automatizadas utilizando **Pytest**, asegurando que las funcionalidades se comporten según lo esperado y facilitando la detección temprana de errores. Además, se han configurado hooks de Git para verificar la sintaxis y ejecutar pruebas antes de cada commit, manteniendo la integridad y calidad del código.
+
+### Gestión de Versiones y Despliegue:
+
+Se han establecido ramas específicas para el desarrollo y producción, siguiendo buenas prácticas en la gestión de versiones. Recientemente, se decidió renombrar la rama `develop` a `main` y eliminar la rama `master` para alinearse con convenciones modernas.
+
+El despliegue de la aplicación se realiza en la plataforma **Render**, aprovechando flujos de trabajo automatizados que incluyen la ejecución de pruebas, despliegue del código y verificación de la salud del servicio post-despliegue. Esto garantiza que la aplicación esté siempre en un estado funcional y accesible para los usuarios.
+
+### Colaboración y Comunidad:
+
+El proyecto está abierto a la comunidad, fomentando la colaboración a través de **issues** y **pull requests** en GitHub. Se han etiquetado issues con descripciones claras y se ha mantenido una comunicación activa con los colaboradores para resolver problemas y mejorar continuamente el proyecto.
+
+### Principios de Ciencia Abierta:
+
+Siguiendo los principios de la ciencia abierta, el repositorio promueve la transparencia y reproducibilidad, permitiendo que otros investigadores y desarrolladores accedan, utilicen y contribuyan al proyecto. La integración con **Zenodo** (en nuestro caso **Fakenodo**) facilita la preservación a largo plazo de los datos y modelos, asegurando su disponibilidad para futuras investigaciones.
+
+### Conclusión:
+
+El repositorio **choco-hub-1** representa un esfuerzo significativo en la gestión y análisis de modelos de características, integrando herramientas modernas y siguiendo prácticas recomendadas en el desarrollo de software. Su enfoque en la automatización, calidad del código y principios de ciencia abierta lo convierten en un recurso valioso para la comunidad de investigadores y desarrolladores interesados en la variabilidad del software y la gestión de configuraciones.
 
 ## Descripción del sistema 
 
