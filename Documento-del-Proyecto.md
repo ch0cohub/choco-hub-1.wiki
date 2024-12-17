@@ -10,7 +10,7 @@ Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [ALONSO LANZARÁN, ALFONSO LUIS](https://github.com/alfalolan) | 7 | 170 | 3| 3 | Permite que puedas editar un UVL para luego copiarlo o guardarlo y exportarlo
 [CABALLERO MARÍA, PABLO](https://github.com/Pablo-Caballero-Maria) | 70 | 771 | 14 | 8 | Generar nuevos criterios de búsqueda para el módulo "explore" e implementar un sistema de descarga para los resultados filtrados 
-[CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | XX | YY | ZZ | II | Descripción breve 
+[CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | 9 | 802 | 7 | 3 | Subir datasets de manera anónima y poder hacerlos públicos más tarde
 [DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | 43 | 1378 | 9 | 17 | Ver datasets de un autor - Ver uvl en distintos formatos 
 [GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | 30 | 1299 | 8 | 11 | Rate Data Set and Models 
 [PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | 13 | 842 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
