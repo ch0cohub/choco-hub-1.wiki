@@ -184,7 +184,7 @@ Plataforma modular para **análisis de modelos de características**, permitiend
 
 #### Propuesta de Cambio: Cambiar el texto a negrita
 
-**Objetivo:** Se propone realizar un cambio menor en la línea 9 del archivo `choco-hub-1/app/modules/public/templates/public/index.html` para que todo el texto aparezca en negrita. Este cambio se enfoca en el proceso de evolución y gestión de la configuración.
+**Objetivo:** Se propone realizar un cambio menor en la línea 9 del archivo `choco-hub-1/app/modules/public/templates/public/index.html` para que todo el texto aparezca en negrita. Este cambio se enfoca en el proceso de evolución y gestión de la configuración. Este cambio se explica más en detalle en la sección de _Ejercicio de propuesta de cambio_.
 
 ### Beneficios del Enfoque Adoptado
 
@@ -207,16 +207,6 @@ Durante el desarrollo de choco-hub-1, el equipo ha enfrentado diversos desafíos
 3. **Mantenimiento de la Calidad del Código:** A medida que el proyecto crece, mantener la calidad del código es más desafiante. El uso de SonarCloud y revisiones de código rigurosas ayudan a identificar y corregir problemas antes de integrar cambios al código principal.
 4. **Escalabilidad del Sistema:** Asegurar que la plataforma maneje un aumento en la cantidad de modelos y usuarios requiere planificación cuidadosa y tecnologías escalables.
 5. **Gestión de la Retroalimentación de Usuarios:** Recopilar y analizar retroalimentación de usuarios efectivamente es crucial. Se implementaron mecanismos estructurados para recoger comentarios y un equipo dedicado a analizar y priorizar mejoras basadas en esta retroalimentación.
-
-### Futuras Direcciones y Mejoras
-
-El desarrollo de choco-hub-1 continúa evolucionando para adaptarse a necesidades cambiantes. Algunas futuras direcciones incluyen:
-
-1. **Ampliación de Funcionalidades de Colaboración:** Implementar características que faciliten la colaboración entre usuarios, como compartir modelos, colaborar en tiempo real y gestionar permisos de acceso.
-2. **Mejoras en la Experiencia de Usuario:** Iterar sobre el diseño de la interfaz para hacerla más intuitiva y accesible, basándose en retroalimentación constante de usuarios.
-3. **Soporte para Nuevos Formatos de Modelos:** Ampliar compatibilidad con otros formatos de modelos de características, aumentando versatilidad y alcance de la plataforma.
-4. **Optimización del Rendimiento:** Mejorar continuamente el rendimiento del sistema, optimizando tiempos de respuesta y eficiencia en manejo de grandes volúmenes de datos.
-5. **Implementación de Seguridad Avanzada:** Fortalecer medidas de seguridad para proteger datos y garantizar privacidad de usuarios, implementando prácticas avanzadas como encriptación de datos y auditorías periódicas de seguridad.
 
 ### Conclusión
 
