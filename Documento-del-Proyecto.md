@@ -13,7 +13,7 @@ Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 [CARREÑO MARIÑO, RICARDO](https://github.com/RIKICARRE) | 9 | 802 | 7 | 3 | Subir datasets de manera anónima y poder hacerlos públicos más tarde
 [DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | 43 | 1378 | 9 | 17 | Ver datasets de un autor - Ver uvl en distintos formatos 
 [GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | 30 | 1299 | 8 | 11 | Rate Data Set and Models 
-[PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | 13 | 842 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
+[PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | 16 | 903 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
 **TOTAL** | tXX | tYY | tZZ | tII | Descripción breve 
 
 
