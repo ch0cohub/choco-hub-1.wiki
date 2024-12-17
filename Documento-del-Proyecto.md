@@ -2,8 +2,7 @@
 
 
 ### Indicadores del proyecto
-
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
+Adjuntamos las propias gráficas y métricas de Github:
 https://github.com/ch0cohub/choco-hub-1/graphs/contributors
 
 Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
