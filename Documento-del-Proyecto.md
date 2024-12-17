@@ -252,7 +252,7 @@ El encargado de revisar la solicitud de cambio solucionará los conflictos en ca
 
 Una vez aprobada la solicitud de cambio se cerrará la issue, preferiblemente añadiendo closes #nº de issue en el commit de fusión.
 
-Al hacer un commit a main aceptando la solicitud de cambio se desencadena la ejecución de diferentes workflows de CI y CD, entre ellos uno que envía a ch0cohub2 una petición de cambio con la ultima actualización de main.
+Al hacer un commit a main aceptando la solicitud de cambio se desencadena la ejecución de diferentes workflows de CI y CD, entre ellos uno que envía a ch0cohub2 una petición de cambio con la ultima actualización de main y otro que genera un versionado, por defecto será un patch
 
 Por último se borrará la rama utilizada para introducir el cambio.
 
