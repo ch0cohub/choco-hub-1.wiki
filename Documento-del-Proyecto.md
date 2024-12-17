@@ -14,7 +14,7 @@ Miembro del equipo | Commits | LoC | Test | Issues | Work Item|
 [DELL AGUILA UREÑA, FRANCO](https://github.com/FrancoDellAguila) | 43 | 1378 | 9 | 17 | Ver datasets de un autor - Ver uvl en distintos formatos 
 [GONZÁLEZ BENITO, CLAUDIO](https://github.com/ClaudioGonzalezBenito) | 30 | 1299 | 8 | 11 | Rate Data Set and Models 
 [PORCAR ARAGÓN, ANTONIO DANIEL](https://github.com/antporara) | 16 | 903 | 37 | 13 | Generar nuevos casos de prueba para aumentar la cobertura y poder detectar fallos en el sistema.
-**TOTAL** | 178 | 5615 | 79 | 55| Descripción breve 
+**TOTAL** | 178 | 5885 | 79 | 55| -
 
 
 ### Integración con otros equipos 
