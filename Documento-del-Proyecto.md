@@ -138,13 +138,21 @@ Etiquetas: Task, High Priority.
 
 Tras crear la issue se le asignará un responsable, por ejemplo antporara.
 Dicho responsable creará una rama a partir de main para realizar los commits necesarios hasta solventar el issue. Esta rama debe seguir las directrices descritas en la política de ramas, un nombre válido sería WI-9-Task_M3 (No sería necesario crear una rama para un cambio tan pequeño pero se hace para ilustrar el proceso completo)
+
 Una vez creada la rama se realizarán los cambios en el código y se enviarán en un commit que siga lo definido en la política de commit, un commit válido sería.
+
 Título: Task(public): Cambiar texto latest datests a negrita.
-Una vez realizado el commit que introduce el cambio sería el momento de hacer los tests pertinentes, debido a la trivialidad del cambio no sería necesario.
+
+Tras realizar el commit que introduce el cambio sería el momento de hacer los tests pertinentes, debido a la trivialidad del cambio no sería necesario.
+
 Con los test ya implementados se crearía una solicitud de cambio a main, el responsable del cambio(antporara en el ejemplo) asignará como revisor a un miembro del equipo diferente(por ejemplo Franco Dell Águila).
+
 El encargado de revisar la solicitud de cambio solucionará los conflictos en caso de que los hubiera y aprobará o no la solicitud de cambio.
+
 Una vez aprobada la solicitud de cambio se cerrará la issue, preferiblemente añadiendo closes #nº de issue en el commit de fusión.
+
 Al hacer un commit a main aceptando la solicitud de cambio se desencadena la ejecución de diferentes workflows de CI y CD, entre ellos uno que envía a ch0cohub2 una petición de cambio con la ultima actualización de main.
+
 Por último se borrará la rama utilizada para introducir el cambio.
 
 
