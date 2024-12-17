@@ -120,13 +120,114 @@ A lo largo del desarrollo del proyecto, se han implementado varios cambios y mej
 
 - **Automatización de las pruebas**: Se configuró un flujo de trabajo en GitHub Actions (check_tests.yml) para automatizar la ejecución de pruebas en el sistema. Esta automatización permite verificar la estabilidad y fiabilidad del código de forma continua, detectando fallos en etapas tempranas del desarrollo al integrar cambios en el repositorio. 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+
+El proyecto **choco-hub-1** se centra en la gestión y análisis de modelos de características utilizando el formato **UVL** (Universal Variability Language). Para asegurar la calidad, eficiencia y colaboración dentro del equipo, se ha seguido un proceso estructurado que integra diversas herramientas y metodologías.
+
+#### Proceso de Desarrollo
+
+El ciclo de vida de choco-hub-1 se basa en los principios de desarrollo ágil, destacando la automatización de **CI/CD** (Integración Continua y Despliegue Continuo).
+
+#### Planificación
+
+Se identifican **requisitos**, se definen **funcionalidades** y se establecen **prioridades** mediante historias de usuario detalladas. Usando las issues de GitHub, clasificamos las tareas a realizar en Low, Medium o High Priority. Usamos la herramienta de gestión de proyecto **GitHub Project** para facilitar la transparencia y la agilidad.
+
+#### Desarrollo
+
+Se implementa el **código** siguiendo especificaciones previas, enfocándose en código limpio y mantenible. **GitHub** gestiona el control de versiones, permitiendo colaboración eficiente y seguimiento de cambios.
+
+#### Pruebas
+
+Se asegura la **calidad del software** mediante un enfoque integral de pruebas automatizadas y manuales. **Pytest** realiza pruebas automatizadas para verificar funcionalidad, rendimiento y seguridad. **GitHub Actions** automatiza la ejecución de estas pruebas con cada cambio de código, previniendo la introducción de errores. Las pruebas manuales complementan este enfoque, evaluando aspectos como la usabilidad y experiencia del usuario, y se realizan pruebas de regresión para asegurar que nuevas funcionalidades no afecten negativamente las existentes.
+
+#### Despliegue
+
+El **despliegue** se realiza de manera automatizada utilizando **Render**, garantizando consistencia del entorno y facilitando la replicabilidad. Se emplean técnicas de **despliegue continuo (CD)** para minimizar el tiempo entre desarrollo y disponibilidad. Durante el despliegue, se implementan medidas de **monitoreo** y **logging** para supervisar rendimiento y detectar problemas en tiempo real.
+
+#### Mantenimiento
+
+Incluye **monitoreo continuo**, **corrección de errores** y **actualización de funcionalidades** basadas en retroalimentación de usuarios. Se gestionan incidencias y solicitudes de mejora de manera ágil, revisando periódicamente el código y la arquitectura para optimización. La documentación actualizada y la capacitación continua del equipo son esenciales para mantener la calidad y coherencia del sistema.
+
+### Herramientas Utilizadas
+
+Diversas herramientas se integran para optimizar cada fase del desarrollo:
+
+#### GitHub
+
+Plataforma principal para **control de versiones**, gestión de código fuente y colaboración del equipo. Utiliza ramas específicas para desarrollo y producción, siguiendo buenas prácticas. Recientemente, se renombró la rama `develop` a `main` y se eliminó `master` para alinearse con convenciones modernas e inclusividad. Las **pull requests** facilitan revisiones de código por pares, asegurando calidad antes de integrar cambios al código principal.
+
+#### GitHub Actions
+
+Automatiza flujos de trabajo de **integración y despliegue continuo (CI/CD)**. Configura pipelines que ejecutan pruebas automatizadas, compilan código y despliegan la aplicación eficientemente. Se integra con otras herramientas para personalización avanzada, reduciendo errores humanos y acelerando desarrollo y despliegue.
+
+#### Render
+
+**Render** es la plataforma utilizada para simplificar el despliegue de aplicaciones en entornos consistentes y reproducibles. Proporciona un flujo de trabajo unificado que permite desplegar la aplicación directamente desde el repositorio de código, asegurando que se ejecuta de manera idéntica en diferentes entornos. Render automatiza el proceso de configuración y escalado del entorno, eliminando la necesidad de gestionar manualmente servidores o infraestructura, y facilitando la colaboración al ofrecer un entorno homogéneo para desarrollo, pruebas y producción.
+
+#### Pytest
+
+Framework para **pruebas automatizadas**, soportando pruebas unitarias, de integración y funcionales. Facilita una cobertura completa que mejora la calidad del código y detecta errores tempranamente. Su flexibilidad y variedad de plugins permiten integración y personalización según necesidades del proyecto.
+
+#### SonarCloud
+
+Realiza **análisis estático del código**, identificando vulnerabilidades, bugs y malas prácticas. Proporciona informes y métricas sobre la salud del código, permitiendo al equipo detectar y corregir problemas proactivamente. Integrado con GitHub Actions, ejecuta análisis automáticamente con cada cambio de código, manteniendo altos estándares de calidad.
+
+#### Zenodo (en nuestro caso Fakenodo)
+
+Plataforma para **preservación y compartición de datos científicos**, almacenando modelos UVL con **DOI** (Digital Object Identifier). Mejora la citabilidad y acceso a modelos, facilitando su referencia en trabajos académicos y aumentando visibilidad y reutilización. Garantiza almacenamiento a largo plazo y accesibilidad segura, cumpliendo con estándares de apertura y transparencia.
+
+#### Flamapy
+
+Plataforma modular para **análisis de modelos de características**, permitiendo validación, configuración y optimización de modelos UVL. Proporciona una interfaz intuitiva y funcionalidades avanzadas que apoyan al equipo de desarrollo y usuarios finales, integrándose con otras herramientas del stack tecnológico para gestionar eficientemente los modelos.
+
+### Ejemplo de Implementación de un Cambio
+
+#### Propuesta de Cambio: Cambiar el texto a negrita
+
+**Objetivo:** Se propone realizar un cambio menor en la línea 9 del archivo `choco-hub-1/app/modules/public/templates/public/index.html` para que todo el texto aparezca en negrita. Este cambio se enfoca en el proceso de evolución y gestión de la configuración.
+
+### Beneficios del Enfoque Adoptado
+
+El enfoque basado en metodologías ágiles y herramientas especializadas aporta múltiples beneficios al desarrollo de choco-hub-1:
+
+1. **Flexibilidad y Adaptabilidad:** Permite al equipo responder rápidamente a cambios en requisitos y prioridades, adaptándose a necesidades emergentes sin perder foco en los objetivos principales.
+2. **Calidad del Software:** Pruebas automatizadas, análisis estático de código y revisiones por pares aseguran altos estándares de calidad, minimizando errores y vulnerabilidades.
+3. **Colaboración Eficiente:** Herramientas como GitHub facilitan comunicación y colaboración, promoviendo cohesión y eficiencia en el desarrollo.
+4. **Automatización de Procesos:** GitHub Actions reduce tiempo dedicado a tareas repetitivas y minimiza errores humanos, acelerando el ciclo de desarrollo y despliegue.
+5. **Escalabilidad y Mantenibilidad:** Arquitectura modular y uso de contenedores aseguran que el sistema pueda escalar eficientemente y que el mantenimiento sea manejable, permitiendo futuras expansiones y mejoras sin comprometer estabilidad.
+6. **Retroalimentación Continua:** Recopilación y análisis constante de retroalimentación de usuarios permiten al equipo identificar áreas de mejora y ajustar la dirección del desarrollo según necesidades reales, aumentando satisfacción y adopción de la plataforma.
+7. **Preservación y Compartición de Datos:** Uso de Zenodo (en nuestro caso Fakenodo) para preservación y compartición de modelos UVL asegura accesibilidad y citabilidad, promoviendo transparencia y facilitando colaboración con otros investigadores y desarrolladores.
+
+### Desafíos y Soluciones
+
+Durante el desarrollo de choco-hub-1, el equipo ha enfrentado diversos desafíos:
+
+1. **Gestión de la Complejidad de los Modelos UVL:** Los modelos UVL son altamente complejos. Se diseñó una arquitectura modular que descompone los modelos en componentes manejables y reutilizables, facilitando análisis y optimización.
+2. **Integración de Herramientas Diversas:** Integrar múltiples herramientas puede ser complicado. Se optó por plataformas compatibles y bien documentadas, como GitHub y Render, que facilitan integración y automatización de flujos de trabajo.
+3. **Mantenimiento de la Calidad del Código:** A medida que el proyecto crece, mantener la calidad del código es más desafiante. El uso de SonarCloud y revisiones de código rigurosas ayudan a identificar y corregir problemas antes de integrar cambios al código principal.
+4. **Escalabilidad del Sistema:** Asegurar que la plataforma maneje un aumento en la cantidad de modelos y usuarios requiere planificación cuidadosa y tecnologías escalables.
+5. **Gestión de la Retroalimentación de Usuarios:** Recopilar y analizar retroalimentación de usuarios efectivamente es crucial. Se implementaron mecanismos estructurados para recoger comentarios y un equipo dedicado a analizar y priorizar mejoras basadas en esta retroalimentación.
+
+### Futuras Direcciones y Mejoras
+
+El desarrollo de choco-hub-1 continúa evolucionando para adaptarse a necesidades cambiantes. Algunas futuras direcciones incluyen:
+
+1. **Ampliación de Funcionalidades de Colaboración:** Implementar características que faciliten la colaboración entre usuarios, como compartir modelos, colaborar en tiempo real y gestionar permisos de acceso.
+2. **Mejoras en la Experiencia de Usuario:** Iterar sobre el diseño de la interfaz para hacerla más intuitiva y accesible, basándose en retroalimentación constante de usuarios.
+3. **Soporte para Nuevos Formatos de Modelos:** Ampliar compatibilidad con otros formatos de modelos de características, aumentando versatilidad y alcance de la plataforma.
+4. **Optimización del Rendimiento:** Mejorar continuamente el rendimiento del sistema, optimizando tiempos de respuesta y eficiencia en manejo de grandes volúmenes de datos.
+5. **Implementación de Seguridad Avanzada:** Fortalecer medidas de seguridad para proteger datos y garantizar privacidad de usuarios, implementando prácticas avanzadas como encriptación de datos y auditorías periódicas de seguridad.
+
+### Conclusión
+
+El proyecto **choco-hub-1** de DiversoLab representa un esfuerzo significativo en la gestión y análisis de modelos de características utilizando el formato UVL. A través de un proceso de desarrollo estructurado basado en metodologías ágiles y respaldado por herramientas especializadas, el equipo ha construido una plataforma robusta, escalable y centrada en el usuario. La implementación de funcionalidades adicionales, como la capacidad de calificación y comentarios, demuestra la capacidad del equipo para responder efectivamente a las necesidades de los usuarios y mejorar continuamente el sistema.
+
+La combinación de una **arquitectura modular**, **prácticas de desarrollo de alta calidad** y una **cultura de colaboración y mejora continua** posiciona a choco-hub-1 como una herramienta valiosa en la gestión de modelos de características. Mirando hacia el futuro, el proyecto está bien encaminado para seguir evolucionando, incorporando nuevas tecnologías y funcionalidades que aumenten su utilidad y relevancia en un entorno tecnológico en constante cambio.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
-### Ejercicio de propuesta de cambio
+## Ejercicio de propuesta de cambio
 Se propone realizar un cambio menor, cambiar la línea 9 del archivo choco-hub-1/app/modules/public/templates/public
 /index.html para que aparezca todo el texto en negrita. De esta forma centrarnos en el proceso de evolución y gestión de la configuración.
 
