@@ -214,8 +214,63 @@ El proyecto **choco-hub-1** de DiversoLab representa un esfuerzo significativo e
 
 La combinación de una **arquitectura modular**, **prácticas de desarrollo de alta calidad** y una **cultura de colaboración y mejora continua** posiciona a choco-hub-1 como una herramienta valiosa en la gestión de modelos de características. Mirando hacia el futuro, el proyecto está bien encaminado para seguir evolucionando, incorporando nuevas tecnologías y funcionalidades que aumenten su utilidad y relevancia en un entorno tecnológico en constante cambio.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+### Entorno de desarrollo 
+El entorno de desarrollo utilizado en ch0cohub/choco-hub-1 está cuidadosamente configurado para facilitar el desarrollo, despliegue y colaboración. A continuación, se presenta una descripción detallada de los componentes, herramientas y pasos necesarios para configurar y ejecutar el sistema al completo.
+Herramientas y Tecnologías Utilizadas
+
+El sistema está desarrollado principalmente con Python. Este lenguaje se seleccionó por su flexibilidad y su ecosistema maduro, adecuado para realizar análisis y manipulación de modelos. Las versiones de Python utilizadas están documentadas en los archivos del proyecto y se pueden gestionar mediante virtual environments para evitar conflictos entre dependencias.
+
+Para garantizar consistencia en todos los entornos, se utilizan Docker y archivos de configuración específicos como .env.docker.example y .env.local.example. Docker proporciona contenedores que incluyen todas las dependencias y configuraciones del sistema, garantizando que el proyecto pueda ser ejecutado en cualquier máquina sin problemas de compatibilidad.
+
+Adicionalmente, se implementaron flujos de trabajo mediante GitHub Actions para la integración y el despliegue continuo (CI/CD). Estos flujos permiten automatizar tareas críticas como la ejecución de pruebas, validación del código y despliegue en plataformas como Render.
+Instalación del Sistema y Subsistemas Relacionados
+
+Para instalar y ejecutar el sistema, es necesario seguir una serie de pasos:
+
+    Requisitos Previos
+    Antes de comenzar, asegúrate de tener instaladas las siguientes herramientas:
+        Python 3.8+: La versión recomendada del lenguaje de programación.
+        Docker y Docker Compose: Herramientas para la creación y administración de contenedores.
+        Git: Para clonar y gestionar el repositorio del proyecto.
+
+    Clonación del Repositorio
+    Clona el proyecto desde GitHub:
+
+git clone https://github.com/ch0cohub/choco-hub-1.git
+cd choco-hub-1
+
+Creación del Entorno Virtual
+Se recomienda el uso de un entorno virtual de Python para instalar las dependencias sin interferir con otras configuraciones.
+
+python3 -m venv venv
+source venv/bin/activate  # En sistemas UNIX
+venv\Scripts\activate     # En Windows
+
+Instalación de Dependencias
+Las dependencias necesarias para ejecutar el sistema están definidas en requirements.txt. Instálalas con el siguiente comando:
+
+pip install -r requirements.txt
+
+Configuración del Entorno
+Configura las variables de entorno usando los archivos de ejemplo proporcionados en el proyecto. Copia uno de los archivos .env según el entorno deseado:
+
+cp .env.docker.example .env
+
+Ejecución con Docker
+Para garantizar que todo funcione correctamente, se utiliza Docker Compose para construir y ejecutar el proyecto. Este proceso creará los contenedores necesarios para el sistema.
+
+docker-compose up --build
+
+Ejecución Local
+Si prefieres ejecutar el sistema localmente sin contenedores, puedes utilizar directamente el servidor de desarrollo de Python:
+
+    python app/main.py
+
+Entorno de Desarrollo y Equipos de Trabajo
+
+El proyecto permite flexibilidad para que cada miembro del equipo utilice su entorno de desarrollo preferido. Algunos miembros han utilizado entornos como VS Code o PyCharm debido a su soporte robusto para Python y herramientas de integración con Docker y Git. Para proyectos más complejos, se ha empleado Vagrant para crear máquinas virtuales con configuraciones predefinidas.
+
+Los flujos de trabajo automatizados con GitHub Actions facilitan la colaboración, ya que se ejecutan pruebas automáticamente y se validan los nombres de las ramas al hacer push al repositorio. Herramientas como SonarCloud también se integran para garantizar la calidad del código y detectar posibles vulnerabilidades. 
 
 ## Ejercicio de propuesta de cambio
 Se propone realizar un cambio menor, cambiar la línea 9 del archivo choco-hub-1/app/modules/public/templates/public
